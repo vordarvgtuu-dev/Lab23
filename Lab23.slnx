@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../DZLab23/DZLab23.vcxproj" />
+  <Project Path="Lab23.vcxproj" />
+</Solution>
